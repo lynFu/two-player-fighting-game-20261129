@@ -14,8 +14,10 @@
 <body>
 <canvas id="game" aria-label="Cinder and Gale: a two-player fighting game. Player 1 uses A D W S and F G H T, Player 2 the arrow keys and comma, period, slash and apostrophe."></canvas>
 <p id="status" role="status" aria-live="polite"></p>
-<!-- Plain classic scripts in dependency order, so the game also opens from file://
-     (ES modules are blocked by CORS there) with no build step and no network. -->
+<!-- PixiJS (vendored, minified) paints the game; the game's own scripts stay plain
+     classic scripts in dependency order, so the page also opens from file://
+     with no build step and no network. -->
+<script src="./vendor/pixi.min.js"></script>
 <script src="./src/config.js"></script>
 <script src="./src/random.js"></script>
 <script src="./src/audio.js"></script>

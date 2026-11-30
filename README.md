@@ -57,14 +57,17 @@ a deterministic scene for screenshots. `?test=1` runs a headless self-test.
 - `game/src/combat.js` — fighter states, hit resolution, rounds and the timer.
 - `game/src/ai.js` — the autopilot that plays a fighter on its own.
 - `game/src/input.js` — keyboard and mouse input.
-- `game/src/render.js` — the stage, the code-drawn fighters, HUD and screens.
+- `game/src/render.js` — the PixiJS stage, fighters, particles, HUD and screens.
 - `game/src/shots.js` — the deterministic screenshot scenes.
 - `game/src/main.js` — boot, the fixed-step loop and screen flow.
+- `game/vendor/pixi.min.js` — PixiJS 7.4.2 (MIT), vendored; the only library.
 - `main.ts` — hands the game in: copies `game/` and `screenshots/` to `/output`
   and writes `dossier.json` with the vendored make.fun library.
 
-All art is drawn with Canvas 2D code and all sound is synthesised with WebAudio —
-nothing is copied from a commercial game, and the game loads no file outside `game/`.
+All art is original and drawn by the game's own code (the stage layers are baked
+to textures at load; the fighters are drawn every frame), and all sound is
+synthesised with WebAudio — nothing is copied from a commercial game, and the
+game loads no file outside `game/`.
 
 ## License
 
